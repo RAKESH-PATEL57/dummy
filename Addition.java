@@ -14,6 +14,10 @@ public class Addition {
     public static double add(double num1, double num2) {
         return num1 + num2;
     }
+
+
+    //testing 1
+    //testing 2
     
     public static void main(String[] args) {
         // Test addition of two integers
